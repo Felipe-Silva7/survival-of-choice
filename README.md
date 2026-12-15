@@ -1,4 +1,4 @@
-# Survival of Choice 🧟‍♂️🎒
+# Survival of Choice
 
 ![Status](https://img.shields.io/badge/Status-Concluído-success)
 ![Versão](https://img.shields.io/badge/Versão-1.0.0-blue)
@@ -10,7 +10,7 @@ Bem-vindo ao **Survival of Choice**, um jogo de sobrevivência em texto baseado 
 
 ---
 
-## 📑 Tabela de Conteúdos
+## Tabela de Conteúdos
 1. [História e Narrativa](#-história-e-narrativa)
 2. [Objetivos do Jogo](#-objetivos-do-jogo)
 3. [Tecnologias Utilizadas](#-tecnologias-utilizadas)
@@ -23,7 +23,7 @@ Bem-vindo ao **Survival of Choice**, um jogo de sobrevivência em texto baseado 
 
 ---
 
-## 📖 História e Narrativa
+## História e Narrativa
 
 ### Ambientação
 O ano é atual, mas o mundo como conhecemos acabou. Um surto viral sem precedentes se espalhou globalmente em questão de dias, transformando a maior parte da população em criaturas irracionais e violentas. A sociedade civil entrou em colapso: as ruas estão infestadas, saqueadores dominam as áreas abandonadas, o suprimento de energia está falhando e a comida se tornou a moeda mais valiosa do novo mundo. 
@@ -40,19 +40,19 @@ A narrativa se desdobra ao longo de 10 dias de puro terror psicológico e sobrev
 
 ---
 
-## 🎯 Objetivos do Jogo
+## Objetivos do Jogo
 
 O objetivo principal é simples: **Sobreviver até o resgate no 10º dia**.
 Para isso, você deve equilibrar cuidadosamente as seguintes métricas do seu inventário:
-- ❤️ **Vida (0 a 10)**: Zera e o jogo acaba.
-- 🍗 **Fome (0 a 5)**: Ficar sem comida causará perda constante de vida e energia.
-- 💧 **Sede (0 a 5)**: Ficar sem água é letal rapidamente.
-- 🔫 **Balas e 🔪 Durabilidade da Arma**: Necessários para enfrentar os horrores lá fora sem sofrer dano letal.
-- 💊 **Remédios e 🩹 Kits Médicos**: Itens cruciais para curar infecções e restaurar grandes quantidades de vida.
+- **Vida (0 a 10)**: Zera e o jogo acaba.
+- **Fome (0 a 5)**: Ficar sem comida causará perda constante de vida e energia.
+- **Sede (0 a 5)**: Ficar sem água é letal rapidamente.
+- **Balas e  Durabilidade da Arma**: Necessários para enfrentar os horrores lá fora sem sofrer dano letal.
+- **Remédios e  Kits Médicos**: Itens cruciais para curar infecções e restaurar grandes quantidades de vida.
 
 ---
 
-## 💻 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **TypeScript**: Para tipagem forte e construção da lógica sequencial orientada a módulos.
 - **HTML5**: Estrutura base de inicialização no navegador.
@@ -60,7 +60,7 @@ Para isso, você deve equilibrar cuidadosamente as seguintes métricas do seu in
 
 ---
 
-## ⚙️ Pré-requisitos de Sistema
+## Pré-requisitos de Sistema
 
 Antes de começar, certifique-se de ter os seguintes softwares instalados na sua máquina:
 1. [Node.js e npm](https://nodejs.org/pt-br/) (necessário para o compilador TypeScript).
@@ -70,7 +70,7 @@ Antes de começar, certifique-se de ter os seguintes softwares instalados na sua
 
 ---
 
-## 🚀 Instalação e Execução
+## Instalação e Execução
 
 Siga este passo a passo para compilar e rodar o projeto localmente com o Live Server:
 
@@ -96,7 +96,7 @@ npx tsc -w
 
 ---
 
-## 🛠️ Troubleshooting (Problemas Comuns)
+## Troubleshooting (Problemas Comuns)
 
 Caso o jogo não inicie ou algo dê errado, verifique as soluções abaixo:
 
@@ -112,7 +112,7 @@ Caso o jogo não inicie ou algo dê errado, verifique as soluções abaixo:
 
 ---
 
-## 🎮 Como Jogar
+## Como Jogar
 
 Toda a interação do jogo ocorre nativamente através dos diálogos do próprio navegador:
 1. Leia os avisos com atenção (`alert`), eles informam o status de seus recursos e eventos da história.
@@ -121,7 +121,7 @@ Toda a interação do jogo ocorre nativamente através dos diálogos do próprio
 
 ---
 
-## 🤝 Contribuição
+## Contribuição
 
 Contribuições são bem-vindas! Para contribuir:
 1. Faça um Fork do projeto.
@@ -132,7 +132,7 @@ Contribuições são bem-vindas! Para contribuir:
 
 ---
 
-## 📄 Licença
+## Licença
 
 Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
